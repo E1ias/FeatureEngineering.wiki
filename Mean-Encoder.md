@@ -1,4 +1,4 @@
-import numpy as np  
+`import numpy as np  
 import pandas as pd  
 from sklearn.model_selection import StratifiedKFold  
 from itertools import product  
@@ -120,4 +120,4 @@ class MeanEncoder:
                         nf_name]
                 X_new[nf_name] /= self.n_splits
 
-        return X_new
+        return X_new`
